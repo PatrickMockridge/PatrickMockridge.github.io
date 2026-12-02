@@ -11,6 +11,7 @@ export function HeaderLine() {
         <a href={SITE.links.github} target="_blank" rel="noopener noreferrer">GitHub</a>
         <a href={SITE.links.substack} target="_blank" rel="noopener noreferrer">Substack</a>
         <a href={SITE.links.geocymru} target="_blank" rel="noopener noreferrer">geocymru</a>
+        <a href={SITE.links.scalarphysics} target="_blank" rel="noopener noreferrer">scalarphysics</a>
         <a href={MAILTO}>Email</a>
         <a href="/cv.pdf" target="_blank" rel="noopener noreferrer">CV (PDF)</a>
         <span className="header-date">{SITE.updated}</span>
