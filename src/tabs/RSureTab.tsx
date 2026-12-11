@@ -283,7 +283,7 @@ export function RSureTab() {
         <EvidenceTable
           rows={rsureEvidence}
           caption="R-Sure evidence"
-          note="Sources: verification record, formal model, audit report, and coverage report, as of 7 November 2026. Counts drift; the linked artifact is authoritative. The audit is internal and is not an independent audit."
+          note="Sources: verification record, formal model, audit report, and coverage report. Counts drift; the linked artifact is authoritative. The audit is internal and is not an independent audit."
         />
       </Section>
 

@@ -309,7 +309,7 @@ export function DarkWowTab() {
         <EvidenceTable
           rows={darkWowEvidence}
           caption="DarkWow evidence"
-          note="Sources: repository README and architecture documents, as of October 2026. Counts drift; the linked artifacts are authoritative."
+          note="Sources: repository README and architecture documents. Counts drift; the linked artifacts are authoritative."
         />
         <Figure id="darkwow-architecture" caption="Figure 1. DarkWow architecture, abridged.">
           <svg

@@ -278,7 +278,7 @@ export function RGenTab() {
         <EvidenceTable
           rows={rgenEvidence}
           caption="R-Gen evidence"
-          note="Sources: verification record, formal model, race matrix, and adversarial review, as of 4 November 2026. Counts drift; the linked artifact is authoritative. The suites are behavioural evidence; the race results are model theorems."
+          note="Sources: verification record, formal model, race matrix, and adversarial review. Counts drift; the linked artifact is authoritative. The suites are behavioural evidence; the race results are model theorems."
         />
       </Section>
 

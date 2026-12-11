@@ -368,7 +368,7 @@ export function RholoTab() {
         <EvidenceTable
           rows={rholoEvidence}
           caption="Rholo evidence"
-          note="Sources: repository README and specification documents, as of 25 November 2026. Counts drift; the linked artifact is authoritative. The README's ~2,615 is a count of test functions; the ledger's 1,481 + 130 is its test-register inventory."
+          note="Sources: repository README and specification documents. Counts drift; the linked artifact is authoritative. The README's ~2,615 is a count of test functions; the ledger's 1,481 + 130 is its test-register inventory."
         />
         <div className="crate-map">
           {[

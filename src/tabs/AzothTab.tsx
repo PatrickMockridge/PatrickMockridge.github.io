@@ -285,7 +285,7 @@ export function AzothTab() {
         <EvidenceTable
           rows={azothEvidence}
           caption="Azoth evidence"
-          note="As of 27 November 2026. The issue counts are upstream issues filed against NeqSim, not an Equinor engagement."
+          note="The issue counts are upstream issues filed against NeqSim, not an Equinor engagement."
         />
         <Figure id="azoth-pipeline" caption="Figure 1. Azoth pipeline, abridged.">
           <div

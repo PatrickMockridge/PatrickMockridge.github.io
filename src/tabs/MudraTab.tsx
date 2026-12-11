@@ -166,7 +166,7 @@ export function MudraTab() {
         <EvidenceTable
           rows={mudraEvidence}
           caption="Mudra evidence"
-          note="Sources: repository README and docs, as of October 2026. Proof size and circuit properties are implementation claims; the Lean specification and demos are in the repository."
+          note="Sources: repository README and docs. Proof size and circuit properties are implementation claims; the Lean specification and demos are in the repository."
         />
         <Figure id="mudra-pipeline" caption="Figure 1. Mudra proof and verification flow, abridged.">
           <div

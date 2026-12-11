@@ -318,7 +318,7 @@ export function RShareTab() {
         <EvidenceTable
           rows={rshareEvidence}
           caption="R-Share evidence"
-          note="Sources: verification record, formal model, and status chapter, as of 7 November 2026. Counts drift; the linked artifact is authoritative. The 105 axiom audits are an internal Lean check, not a security audit."
+          note="Sources: verification record, formal model, and status chapter. Counts drift; the linked artifact is authoritative. The 105 axiom audits are an internal Lean check, not a security audit."
         />
       </Section>
 

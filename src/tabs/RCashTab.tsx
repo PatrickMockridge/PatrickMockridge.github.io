@@ -434,7 +434,7 @@ export function RCashTab() {
         <EvidenceTable
           rows={rcashEvidence}
           caption="R-Cash evidence"
-          note="Sources: repository, specification, and models, as of 7 November 2026. The 13/13 result is the recorded fixed-node devnet run on 27 October 2026; the mesh and external-asset suites were added later and are not part of that count. Counts drift; the linked artifact is authoritative."
+          note="Sources: repository, specification, and models. The 13/13 result is the recorded fixed-node devnet run on 27 October 2026; the mesh and external-asset suites were added later and are not part of that count. Counts drift; the linked artifact is authoritative."
         />
       </Section>
 
