@@ -32,83 +32,72 @@ export const LEGACY_TAB_ALIASES: Record<string, TabId> = {
 
 export const PAGE_META: Record<
   TabId,
-  { title: string; description: string; path: string; updated: string }
+  { title: string; description: string; path: string }
 > = {
   cv: {
     title: 'Patrick Mockridge — Protocol engineer',
     description:
       'Independent protocol engineer working on privacy protocols, consensus systems, formal verification, and numerical provenance. Selected work: DarkWow, Rholo, R-Cash, R-Gen, R-Share, R-Sure, Azoth, Mudra.',
     path: '/',
-    updated: '2026-11-07',
   },
   darkwow: {
     title: 'DarkWow — Patrick Mockridge',
     description:
       'A private bearer-note system: the note is the asset, possession is authority, and no protocol-level administrator can freeze or confiscate it. ZK Box and Purse, a ZK-based identity/oracle/attestation/stablecoin suite, a no-freeze Promissory Note, an o-cap bridge, a per-block Pedersen supply audit, and a Lean 4 proof-status ledger.',
     path: '/darkwow/',
-    updated: '2026-10-31',
   },
   rholo: {
     title: 'Rholo — Patrick Mockridge',
     description:
       'Rholo is a Rust node for the ρ-calculus, from the RChain lineage: native object capabilities, horizontal scale-out by design, and laws proved at the model and tied to the node.',
     path: '/rholo/',
-    updated: '2026-11-25',
   },
   rcash: {
     title: 'R-Cash — Patrick Mockridge',
     description:
       'A permissionless multi-currency account and cross-border payments network on Rholo: direct FX pools, local stablecoins, and a transfer contract with one terminal state.',
     path: '/r-cash/',
-    updated: '2026-11-07',
   },
   rgen: {
     title: 'R-Gen — Patrick Mockridge',
     description:
       'On-chain records for engineering work: a claim records what was done, a credentialed reviewer validates it, and the approved K-Asset keeps its credentials, disputes, and provenance.',
     path: '/r-gen/',
-    updated: '2026-11-07',
   },
   rshare: {
     title: 'R-Share — Patrick Mockridge',
     description:
       'On-chain booking and rental primitives for Rholo, settled through R-Cash: one booking, escrow, and settlement path for holiday letting, events, ticketing, bike share, car rental, and robotics-as-a-service.',
     path: '/r-share/',
-    updated: '2026-11-07',
   },
   rsure: {
     title: 'R-Sure — Patrick Mockridge',
     description:
       'On-chain insurance market primitives for Rholo: Lloyd’s-style syndicates, brokers, placing slips, policies, and claims, settled through R-Cash and evidenced by R-Gen.',
     path: '/r-sure/',
-    updated: '2026-11-07',
   },
   azoth: {
     title: 'Azoth — Patrick Mockridge',
     description:
       'Chemical-engineering calculations in Python and Rust, where every number carries its provenance, with a browser flowsheet editor, an installable Python package, and an agent layer that runs HAZOP studies on the DeepSeek Harness.',
     path: '/azoth-record/',
-    updated: '2026-11-27',
   },
   mudra: {
     title: 'Mudra — Patrick Mockridge',
     description:
       'A proof-of-trace system for spreadsheets and small programs: a constant-size proof that a committed calculation trace is unchanged.',
     path: '/mudra/',
-    updated: '2026-10-26',
   },
   research: {
     title: 'Research & Writing — Patrick Mockridge',
     description:
       'Research and writing on the Romeo–Juliet critical risk-analysis framework, network influence, secrecy, compromise, the Ingenesist/UNISS simulations, an NFL Big Data Bowl entry on the Combine pressure signal and playing-time allocation gap, and a free-agent valuation of the role premium.',
     path: '/research/',
-    updated: '2026-10-30',
   },
   contact: {
     title: 'Enquiries — Patrick Mockridge',
     description: 'Protocol review, rescue, verification, and advisory enquiries.',
     path: '/contact/',
-    updated: '2026-10-26',
   },
 }
 
@@ -144,12 +133,23 @@ export function formatUpdated(iso: string): string {
   return `${day} ${MONTHS[month - 1]} ${year}`
 }
 
+export function formatMonthYear(iso: string): string {
+  const [year, month] = iso.split('-').map(Number)
+  return `${MONTHS[month - 1]} ${year}`
+}
+
+// Injected at build time from git history, so the dates update themselves.
+export const SITE_UPDATED = __SITE_UPDATED__
+
+export function tabUpdated(tab: TabId): string | null {
+  return __TAB_UPDATED__[tab] ?? null
+}
+
 export const SITE = {
   name: 'Patrick Mockridge',
   location: 'Aberystwyth, Wales',
   email: 'patrickmockridge@gmail.com',
   url: 'https://patrickmockridge.github.io/',
-  updated: 'November 2026',
   links: {
     github: 'https://github.com/PatrickMockridge',
     substack: 'https://technologytruth.substack.com/',

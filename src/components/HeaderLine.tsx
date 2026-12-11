@@ -1,4 +1,4 @@
-import { MAILTO, SITE, pathForTab } from '../data/site'
+import { MAILTO, SITE, SITE_UPDATED, formatMonthYear, pathForTab } from '../data/site'
 import { ThemeToggle } from './ThemeToggle'
 
 export function HeaderLine() {
@@ -15,7 +15,9 @@ export function HeaderLine() {
         <a href={SITE.links.pokerRangeAnalyzer} target="_blank" rel="noopener noreferrer">poker-range-analyzer</a>
         <a href={MAILTO}>Email</a>
         <a href="/cv.pdf" target="_blank" rel="noopener noreferrer">CV (PDF)</a>
-        <span className="header-date">{SITE.updated}</span>
+        {SITE_UPDATED ? (
+          <span className="header-date">{formatMonthYear(SITE_UPDATED)}</span>
+        ) : null}
         <ThemeToggle />
       </nav>
     </header>
