@@ -155,6 +155,7 @@ export const SITE = {
     substack: 'https://technologytruth.substack.com/',
     geocymru: 'https://patrickmockridge.github.io/geocymru/',
     scalarphysics: 'https://patrickmockridge.github.io/scalarphysics/',
+    pokerRangeAnalyzer: 'https://patrickmockridge.github.io/poker-range-analyzer/',
     darkwowRepo: 'https://github.com/PatrickMockridge/DarkWow',
     rholoRepo: 'https://github.com/rhovision-org/rholo',
     rholoSite: 'https://rholo.org/',
