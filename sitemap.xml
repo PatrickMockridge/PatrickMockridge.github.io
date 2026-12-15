@@ -49,6 +49,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://patrickmockridge.github.io/lng-justin-model-record/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://patrickmockridge.github.io/mudra/</loc>
     <lastmod>2026-10-26</lastmod>
     <changefreq>monthly</changefreq>
