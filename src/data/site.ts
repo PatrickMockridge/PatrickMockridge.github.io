@@ -87,7 +87,7 @@ export const PAGE_META: Record<
   justin: {
     title: 'Justin model — Patrick Mockridge',
     description:
-      'A physical-commercial model of LNG in transit: boil-off is a closed material and energy ledger, and cargo value is a decision made with only the information available at the time, shown in a simulated fleet and cargo desk.',
+      'An LNG cargo trading model: boil-off as a physical ledger, cargo value at each decision, and a simulated fleet and cargo desk.',
     path: '/lng-justin-model-record/',
   },
   mudra: {

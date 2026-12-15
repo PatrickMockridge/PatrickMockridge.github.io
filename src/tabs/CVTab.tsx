@@ -47,8 +47,8 @@ export function CVTab() {
             evidenced by R-Gen. Azoth is provenance:
             chemical-engineering calculations where every number carries its source and
             verification state, and unsupported answers are refused. The Justin model is
-            cargo and decision: an LNG cargo whose boil-off is a closed physical ledger
-            and whose value is the best choice available with the information at the time.
+            LNG cargo trading: boil-off as a physical ledger and cargo value as a decision
+            made with the information available.
             Mudra is verification in a familiar form: a spreadsheet calculation proved
             correct without revealing the sheet.
           </p>
@@ -62,7 +62,7 @@ export function CVTab() {
             The method: specify the failure mode before the architecture; prove what can
             be proved; contain what cannot; record provenance with every result. DarkWow is
             containment; Rholo is continuity; R-Cash is composition; R-Gen is claims; R-Share is
-            capacity; R-Sure is risk; Azoth is provenance; Justin model is cargo and decision;
+            capacity; R-Sure is risk; Azoth is provenance; Justin model is LNG cargo trading;
             Mudra is verification in a familiar form.
           </p>
         </div>
@@ -203,10 +203,9 @@ export function CVTab() {
             <div className="work-main">
               <span className="work-title">Justin model</span>
               <span className="work-subtitle">
-                A physical-commercial model of LNG in transit: boil-off as a closed ledger
-                and value as a decision, with a{' '}
+                A model of LNG cargo trading: boil-off ledger, decision-based value, and a{' '}
                 <a href={justin.demo} target="_blank" rel="noopener noreferrer">
-                  simulated fleet and cargo desk
+                  simulated cargo desk
                 </a>
               </span>
             </div>
@@ -214,7 +213,7 @@ export function CVTab() {
               <span>2026; December</span>
               <span>
                 Demonstration; 26 simulated carriers; Rust core with Azoth physics; not
-                calibrated to a ship or terminal
+                calibrated
               </span>
               <span>Design, implementation</span>
             </div>
