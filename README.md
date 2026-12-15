@@ -14,7 +14,7 @@ npm run lint
 
 ## Content
 
-- `src/tabs/` — page content: CV, DarkWow, Rholo, R-Cash, R-Gen, R-Share, R-Sure, Azoth, Mudra, Research, Contact.
+- `src/tabs/` — page content: CV, DarkWow, Rholo, R-Cash, R-Gen, R-Share, R-Sure, Azoth, Justin model, Mudra, Research, Contact.
 - `src/data/` — links, evidence rows, research posts.
 - `src/styles/` — tokens, global styles, window chrome, casework, print.
 

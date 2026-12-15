@@ -77,6 +77,15 @@ const PROJECTS = {
     programmingLanguage: ['Rust', 'Python'],
     license: 'https://www.gnu.org/licenses/agpl-3.0.html',
   },
+  justin: {
+    name: 'Justin model',
+    description:
+      'A physical-commercial model of LNG in transit: boil-off is a closed material and energy ledger, and cargo value is a decision made with only the information available at the time, shown in a simulated fleet and cargo desk.',
+    codeRepository: 'https://github.com/PatrickMockridge/lng-justin-model',
+    site: 'https://patrickmockridge.github.io/lng-justin-model/',
+    programmingLanguage: ['Rust', 'Python', 'JavaScript'],
+    license: 'https://www.gnu.org/licenses/agpl-3.0.html',
+  },
   mudra: {
     name: 'Mudra',
     description:

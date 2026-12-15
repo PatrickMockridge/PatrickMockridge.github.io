@@ -14,6 +14,7 @@ const rcashBase = `${SITE.links.rcashRepo}/blob/main`
 const rgenBase = `${SITE.links.rgenRepo}/blob/main`
 const rshareBase = `${SITE.links.rshareRepo}/blob/main`
 const rsureBase = `${SITE.links.rsureRepo}/blob/main`
+const justinBase = `${SITE.links.justinRepo}/blob/main`
 
 export const darkWow = {
   repo: SITE.links.darkwowRepo,
@@ -167,6 +168,21 @@ export const azoth = {
   harnessSetup: `${SITE.links.azothRepo}/blob/main/agents/deepseek/README.md`,
   caseStudy: `${SITE.links.azothRepo}/tree/main/case-studies/azoth-feed-08`,
   issues: SITE.links.neqsimIssues,
+}
+
+export const justin = {
+  repo: SITE.links.justinRepo,
+  demo: SITE.links.justinDemo,
+  docs: `${SITE.links.justinRepo}/tree/main/docs`,
+  model: `${justinBase}/docs/model.md`,
+  commercial: `${justinBase}/docs/commercial-model.md`,
+  provenance: `${justinBase}/docs/provenance.md`,
+  canals: `${justinBase}/docs/canals.md`,
+  contract: `${justinBase}/docs/fleet-ui-contract.md`,
+  ui: `${justinBase}/docs/ui-specification.md`,
+  demoCase: `${justinBase}/cases/demo.json`,
+  demoTest: `${justinBase}/core/tests/demo.rs`,
+  tests: `${SITE.links.justinRepo}/tree/main/tests`,
 }
 
 export const mudra = {
@@ -542,6 +558,46 @@ export const azothEvidence: EvidenceRow[] = [
     measure: 'Worked study',
     value: 'AZ-FEED-08 Rev C; 16/16 HAZOP actions closed out; one session, about 30 minutes and 12M tokens',
     source: { label: 'Case study', href: azoth.caseStudy },
+  },
+]
+
+export const justinEvidence: EvidenceRow[] = [
+  {
+    measure: 'Reference case',
+    value:
+      '4.0e9 mol (about 70 kt); 0.92 methane, 0.05 ethane, 0.02 propane, 0.01 nitrogen; 3-day leg; 0.11%/day boil-off',
+    source: { label: 'Reference inputs', href: justin.provenance },
+  },
+  {
+    measure: 'Reference valuation',
+    value:
+      'Flexible $45.1M; best single hub $33.9M; flexibility $11.2M (seed 0, $9/GJ forward, ±$3/GJ spread)',
+    source: { label: 'Reference-case test', href: justin.demoTest },
+  },
+  {
+    measure: 'Thermodynamics',
+    value: 'Four components; Peng-Robinson equation of state and equilibrium through a pinned Azoth revision',
+    source: { label: 'The model', href: justin.model },
+  },
+  {
+    measure: 'Boil-off ledger',
+    value: 'Four vapour dispositions; heat rejected closed from enthalpies; material, species and energy residuals tested',
+    source: { label: 'The model', href: justin.model },
+  },
+  {
+    measure: 'Fleet demo',
+    value: '26 simulated carriers; three vessel classes; Suez and Panama transits against dated rule snapshots',
+    source: { label: 'README', href: justin.repo },
+  },
+  {
+    measure: 'Test suites',
+    value: '16 Rust core tests; 2 Python session tests; 62 Node unit tests; 28 browser tests',
+    source: { label: 'Repository tests', href: justin.tests },
+  },
+  {
+    measure: 'Licence',
+    value: 'AGPL-3.0-only; pinned Azoth revision AGPL-3.0-or-later',
+    source: { label: 'README', href: justin.repo },
   },
 ]
 

@@ -8,6 +8,7 @@ import { AzothTab } from './tabs/AzothTab'
 import { ContactTab } from './tabs/ContactTab'
 import { CVTab } from './tabs/CVTab'
 import { DarkWowTab } from './tabs/DarkWowTab'
+import { JustinTab } from './tabs/JustinTab'
 import { MudraTab } from './tabs/MudraTab'
 import { RCashTab } from './tabs/RCashTab'
 import { RGenTab } from './tabs/RGenTab'
@@ -25,6 +26,7 @@ const PANELS: { id: TabId; node: ReactNode }[] = [
   { id: 'rshare', node: <RShareTab /> },
   { id: 'rsure', node: <RSureTab /> },
   { id: 'azoth', node: <AzothTab /> },
+  { id: 'justin', node: <JustinTab /> },
   { id: 'mudra', node: <MudraTab /> },
   { id: 'research', node: <ResearchTab /> },
   { id: 'contact', node: <ContactTab /> },

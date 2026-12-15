@@ -1,7 +1,7 @@
 import { ChronologyTable } from '../components/ChronologyTable'
 import { Enquiries } from '../components/Enquiries'
 import { Section } from '../components/Section'
-import { azoth } from '../data/projects'
+import { azoth, justin } from '../data/projects'
 import { SITE, pathForTab } from '../data/site'
 
 export function CVTab() {
@@ -17,7 +17,7 @@ export function CVTab() {
       <header className="cv-hero screen-only">
         <h1>Patrick Mockridge</h1>
         <p>Protocol engineer</p>
-        <p className="cv-work-index">DarkWow · Rholo · R-Cash · R-Gen · R-Share · R-Sure · Azoth · Mudra</p>
+        <p className="cv-work-index">DarkWow · Rholo · R-Cash · R-Gen · R-Share · R-Sure · Azoth · Justin model · Mudra</p>
         <p>Aberystwyth, Wales</p>
       </header>
 
@@ -46,9 +46,11 @@ export function CVTab() {
             R-Sure is risk: a Lloyd’s-style insurance market settled through R-Cash and
             evidenced by R-Gen. Azoth is provenance:
             chemical-engineering calculations where every number carries its source and
-            verification state, and unsupported answers are refused. Mudra is
-            verification in a familiar form: a spreadsheet calculation proved correct
-            without revealing the sheet.
+            verification state, and unsupported answers are refused. The Justin model is
+            cargo and decision: an LNG cargo whose boil-off is a closed physical ledger
+            and whose value is the best choice available with the information at the time.
+            Mudra is verification in a familiar form: a spreadsheet calculation proved
+            correct without revealing the sheet.
           </p>
         </div>
         <div className="prose print-only">
@@ -60,8 +62,8 @@ export function CVTab() {
             The method: specify the failure mode before the architecture; prove what can
             be proved; contain what cannot; record provenance with every result. DarkWow is
             containment; Rholo is continuity; R-Cash is composition; R-Gen is claims; R-Share is
-            capacity; R-Sure is risk; Azoth is provenance; Mudra is verification in a familiar
-            form.
+            capacity; R-Sure is risk; Azoth is provenance; Justin model is cargo and decision;
+            Mudra is verification in a familiar form.
           </p>
         </div>
       </Section>
@@ -199,6 +201,29 @@ export function CVTab() {
           </li>
           <li className="work-row">
             <div className="work-main">
+              <span className="work-title">Justin model</span>
+              <span className="work-subtitle">
+                A physical-commercial model of LNG in transit: boil-off as a closed ledger
+                and value as a decision, with a{' '}
+                <a href={justin.demo} target="_blank" rel="noopener noreferrer">
+                  simulated fleet and cargo desk
+                </a>
+              </span>
+            </div>
+            <div className="work-meta">
+              <span>2026; December</span>
+              <span>
+                Demonstration; 26 simulated carriers; Rust core with Azoth physics; not
+                calibrated to a ship or terminal
+              </span>
+              <span>Design, implementation</span>
+            </div>
+            <a className="work-link" href={pathForTab('justin')}>
+              Record →
+            </a>
+          </li>
+          <li className="work-row">
+            <div className="work-main">
               <span className="work-title">Mudra</span>
               <span className="work-subtitle">
                 Prove a committed calculation trace is unchanged without revealing the
@@ -220,10 +245,13 @@ export function CVTab() {
         </ul>
         <p className="print-only print-urls">
           Records: patrickmockridge.github.io/darkwow/ · /rholo/ · /r-cash/ · /r-gen/ ·
-          /r-share/ · /r-sure/ · /azoth-record/ · /mudra/
+          /r-share/ · /r-sure/ · /azoth-record/ · /lng-justin-model-record/ · /mudra/
         </p>
         <p className="print-only print-urls">
           Azoth editor: patrickmockridge.github.io/azoth/
+        </p>
+        <p className="print-only print-urls">
+          Justin demo: patrickmockridge.github.io/lng-justin-model/
         </p>
       </Section>
 
@@ -232,7 +260,7 @@ export function CVTab() {
           rows={[
             {
               period: '2026',
-              body: 'Delivery: Rholo port (August–October), DarkWow redesign (April–October), R-Cash (October–November), R-Gen/R-Share/R-Sure (November), Azoth, Mudra.',
+              body: 'Delivery: Rholo port (August–October), DarkWow redesign (April–October), R-Cash (October–November), R-Gen/R-Share/R-Sure (November), Azoth, Mudra; Justin model (December).',
             },
             {
               period: '2022–2026',

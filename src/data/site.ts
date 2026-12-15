@@ -7,6 +7,7 @@ export type TabId =
   | 'rshare'
   | 'rsure'
   | 'azoth'
+  | 'justin'
   | 'mudra'
   | 'research'
   | 'contact'
@@ -20,6 +21,7 @@ export const TABS: { id: TabId; label: string }[] = [
   { id: 'rshare', label: 'R-Share' },
   { id: 'rsure', label: 'R-Sure' },
   { id: 'azoth', label: 'Azoth' },
+  { id: 'justin', label: 'Justin model' },
   { id: 'mudra', label: 'Mudra' },
   { id: 'research', label: 'Research' },
   { id: 'contact', label: 'Contact' },
@@ -37,7 +39,7 @@ export const PAGE_META: Record<
   cv: {
     title: 'Patrick Mockridge — Protocol engineer',
     description:
-      'Independent protocol engineer working on privacy protocols, consensus systems, formal verification, and numerical provenance. Selected work: DarkWow, Rholo, R-Cash, R-Gen, R-Share, R-Sure, Azoth, Mudra.',
+      'Independent protocol engineer working on privacy protocols, consensus systems, formal verification, and numerical provenance. Selected work: DarkWow, Rholo, R-Cash, R-Gen, R-Share, R-Sure, Azoth, Justin model, Mudra.',
     path: '/',
   },
   darkwow: {
@@ -81,6 +83,12 @@ export const PAGE_META: Record<
     description:
       'Chemical-engineering calculations in Python and Rust, where every number carries its provenance, with a browser flowsheet editor, an installable Python package, and an agent layer that runs HAZOP studies on the DeepSeek Harness.',
     path: '/azoth-record/',
+  },
+  justin: {
+    title: 'Justin model — Patrick Mockridge',
+    description:
+      'A physical-commercial model of LNG in transit: boil-off is a closed material and energy ledger, and cargo value is a decision made with only the information available at the time, shown in a simulated fleet and cargo desk.',
+    path: '/lng-justin-model-record/',
   },
   mudra: {
     title: 'Mudra — Patrick Mockridge',
@@ -166,6 +174,8 @@ export const SITE = {
     azothRepo: 'https://github.com/PatrickMockridge/Azoth',
     azothEditor: 'https://patrickmockridge.github.io/azoth/',
     azothPyPI: 'https://pypi.org/project/azoth-engine/',
+    justinRepo: 'https://github.com/PatrickMockridge/lng-justin-model',
+    justinDemo: 'https://patrickmockridge.github.io/lng-justin-model/',
     mudraRepo: 'https://github.com/PatrickMockridge/Mudra',
     romeoArchive:
       'https://app.ardrive.io/#/drives/3783e4d5-2ce0-405c-854a-94eb5a4f4b1a?name=Romeo+Juliet+Framework',
